@@ -130,5 +130,11 @@ def similarity():
             
     return render_template('similarity.html', result=result)
 
+@app.route('/plagiarism')
+@login_required
+def plagiarism():
+    return render_template('plagiarism.html')
+
+
 if __name__ == '__main__':
     app.run(debug=True)
